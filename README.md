@@ -1,53 +1,38 @@
-# 👋 Hi, I'm Edvige  
-### 🎯 Aspiring Data Engineer | Passionate about Data, AI & Football ⚽  
-> 🔍 **À la recherche d'une alternance en IA & Data à partir de juin 2027** *(Lyon / Remote)*
----
+# Edvige — Data Engineer en formation
 
-### 🌍 Languages  
-🇫🇷 **French** – Native  
-🇬🇧 **English** – Fluent  
+Étudiant en 2e année de Bachelor IA & Data à Lyon Ynov Campus. Je construis des pipelines de données en Python et SQL : collecter, nettoyer, croiser, stocker et exposer la donnée.
 
----
+### Ce que je cherche
 
-### 🧠 About Me  
+- **Stage en Data Engineering** dans la région lyonnaise, à partir de mars-avril 2027
+- **Alternance** pour ma 3e année, à partir de septembre 2027 — Lyon en priorité, ouvert au reste de la France
 
-- 🌱 Currently studying **Artificial Intelligence and Data**, exploring **Data Engineering, AI, and Machine Learning**  
-- 💬 Love discussing **technology, programming, data projects, and learning experiences**  
-- 👯 Open to collaborate on **projects where I can learn, contribute, and grow**  
-- 📫 Reach me at: **houmasseedviged@gmail.com**  
-- ⚡ *Fun fact:* I’m passionate about football and believe that **well-structured data can predict the future! 📊⚡**  
+### Stack
 
----
+| | |
+|---|---|
+| Langages | Python (pandas), SQL |
+| Bases de données | SQL Server, MariaDB, PostgreSQL / Supabase |
+| Modélisation | MCD / MLD, Oracle Data Modeler |
+| Outils | Git / GitHub, VS Code, Beekeeper Studio, Excel |
 
-### 🏗️ My Data Engineering Journey  
+### Projets
 
-Through my **Football Statistics Project**, I’m practicing the **core steps of Data Infrastructure**:
+**[Pipeline météo × qualité de l'air](https://github.com/HOUDAED/CHallenge-48H-data)** · Python · ETL · API REST\
+Récupère les observations Météo-France et les mesures de 6 polluants, les nettoie, les croise station par station, puis calcule trois indices air-météo servis par une API. Challenge de 48 h en équipe de 3 : j'ai pris en charge l'ingestion, la jointure géospatiale, le calcul des indices, l'API et le worker horaire.
 
-| Step | Description |
-|------|--------------|
-| 📥 **Collection** | Retrieving football match statistics |
-| 🗄️ **Storage** | Organizing data in structured databases |
-| 🔄 **Transformation** | Cleaning and preparing data for analysis |
-| 📊 **Visualization & Prediction** | Enabling insights and building AI models |
+**[Base de données d'une médiathèque](https://github.com/HOUDAED/Mediatheque)** · MariaDB\
+Rôles et droits au plus juste, vues de sécurité, procédures et triggers pour les emprunts et les retours, analyse des requêtes lentes avec `EXPLAIN` et index sur ~200 000 emprunts, scénarios de test.
 
----
+**[World Cup Winner](https://github.com/HOUDAED/World_Cup_Winner)** · Python · Parquet · ML — *en cours*\
+Projet d'équipe : téléchargement et nettoyage de ~50 000 matchs internationaux depuis 1872 pour entraîner un modèle qui pronostique la Coupe du monde 2030.
 
-### ⚙️ Currently Working On  
+**[ETL Football](https://github.com/HOUDAED/ETL-FOOTBALL-SCORE)** · Python · SQLite — *en cours*\
+Matchs récupérés depuis l'API football-data.org et chargés dans une base SQLite. Extraction faite, transformation et chargement en cours.
 
-🏟️ **Football Data Project** – Building an end-to-end data pipeline:  
-- Collect → Clean → Store → Analyze → Predict ⚽📈  
+En ligne : [footmory.com](https://footmory.com), mon jeu de foot.
 
----
+### Contact
 
-### ✨ My Goal  
-
-*To become a skilled **Data Engineer** by combining my passion for **Data, AI, and Football**, and by continuously learning, experimenting, and sharing my journey here on GitHub.*  
-
----
-
-### 📫 Connect with Me   
-[![GitHub Badge](https://img.shields.io/badge/-Edvige-black?style=flat&logo=github&logoColor=white)](https://github.com/HOUDAED)  
-
----
-
-⭐ *Thanks for visiting my profile! Feel free to explore my projects and connect — I’m always open to learning and collaboration.*  
+[LinkedIn](https://www.linkedin.com/in/houdaed) · houmasseedviged@gmail.com\
+Français (natif) · Anglais (professionnel)
